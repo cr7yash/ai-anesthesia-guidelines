@@ -45,15 +45,9 @@ class AnesthesiaGuideline(Base):
     # Timestamps
     created_at = Column(DateTime(timezone=True), server_default=func.now())
     updated_at = Column(DateTime(timezone=True), server_default=func.now(), onupdate=func.now())
-<<<<<<< HEAD
-    
-    # 關聯
-    patient = relationship("Patient")
-=======
 
     # Relationships
     patient = relationship("Patient", back_populates="anesthesia_guidelines")
->>>>>>> Troy
 
 
 class AnesthesiaGuidelineTemplate(Base):

@@ -65,15 +65,10 @@ class SurgeryRecord(Base):
 
     id = Column(Integer, primary_key=True, index=True)
     patient_id = Column(Integer, ForeignKey("patients.id"), nullable=False)
-<<<<<<< HEAD
     language = Column(String(10), nullable=False, default="en")  # en, zh, fr
     group_id = Column(Integer, nullable=True, index=True)  # 用於關聯同一組的多語言版本
     
-    # 手術資訊
-=======
-
     # Surgery information
->>>>>>> Troy
     surgery_name = Column(String(200), nullable=False)
     surgery_type = Column(String(20), nullable=False)  # general, local, regional, sedation
     surgery_date = Column(Date, nullable=False)
