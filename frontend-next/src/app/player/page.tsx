@@ -35,7 +35,7 @@ const LANGUAGE_NAMES: Record<string, string> = {
   'ko': '한국어',
 };
 
-const API_BASE = 'http://localhost:8080';
+const API_BASE = 'http://http://127.0.0.1:8080';
 
 export default function PlayerPage() {
   const [videos, setVideos] = useState<Video[]>([]);
